@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Detector de Monóxido de Carbono</title>
+    <link rel="stylesheet" href="styles.css" />
+
+    <!-- EFECTO DE APARICIÓN SUAVE -->
+    <style>
+      .fade {
+        opacity: 0;
+        transform: translateY(15px);
+        animation: fadeIn 0.8s ease forwards;
+      }
+      @keyframes fadeIn {
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- ======================================
+         HEADER PRINCIPAL 
+    ======================================= -->
+    <header>
+      <div class="logo">
+        <img src="logo.png" alt="Logo del proyecto" class="logo-img" />
+        <h1>Detector de Monóxido de Carbono</h1>
+        <nav>
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="proyecto.html" style="color: #ff7a00">Proyecto</a></li>
+            <li><a href="productos.html">Productos</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- ======================================
+         CONTENIDO PRINCIPAL 
+    ======================================= -->
+    <main>
+      <!-- =============================
+           1. ORIGEN DEL PROYECTO
+      ============================== -->
+      <section class="seccion fade" style="max-width: 900px; margin: 40px auto">
+        <h2>Origen del Proyecto</h2>
+
+        <p style="text-align: justify; line-height: 1.7">
+          Antes de comenzar con el desarrollo del detector de monóxido de
+          carbono <strong>AlertaCO</strong>, una tragedia en la ciudad marcó un
+          antes y un después. Una familia cercana perdió la vida por inhalación
+          de monóxido de carbono producto de una pantalla a gas que quedó
+          encendida durante la noche.
+        </p>
+
+        <p style="text-align: justify; line-height: 1.7">
+          De aquel dolor surgió una convicción: crear una herramienta que
+          permita evitar tragedias silenciosas y proteger a las familias. Así
+          nació <strong>AlertaCO</strong>.
+        </p>
+      </section>
+
+      <!-- =============================
+           2. IDENTIDAD VISUAL
+      ============================== -->
+      <section class="seccion fade" style="max-width: 900px; margin: 40px auto">
+        <h2>Identidad Visual del Proyecto</h2>
+
+        <p style="text-align: justify">
+          La identidad de <strong>AlertaCO</strong> se compone de un
+          isologotipo, donde símbolo y texto funcionan como una unidad
+          indivisible. La tipografía Montserrat aporta claridad y modernidad,
+          mientras que el símbolo representa un ojo/sensor vigilante.
+        </p>
+
+        <p style="text-align: justify">
+          El círculo evoca una partícula de gas; la curva abierta alude a la “C”
+          y la “O”, reforzando el concepto de CO.
+        </p>
+      </section>
+
+      <!-- =============================
+           3. EVOLUCIÓN DEL LOGO (TEXTO)
+      ============================== -->
+      <section class="seccion fade" style="max-width: 900px; margin: 40px auto">
+        <h2>Evolución del Logotipo</h2>
+
+        <p style="text-align: justify">
+          El logotipo evolucionó paso a paso hasta llegar a su versión
+          institucional actual. El enfoque fue mejorar contraste, modernidad,
+          legibilidad y coherencia cromática.
+        </p>
+
+        <!-- QUITÉ LOS <li> Y LO DEJO COMO TEXTO LIMPIO -->
+        <p style="line-height: 1.8; margin-top: 20px">
+          ✔ Curva azul inicial con esfera central.<br />
+          ✔ Prototipos con versiones transparentes.<br />
+          ✔ Ajustes cromáticos en naranja institucional.<br />
+          ✔ Símbolo refinado para uso digital y redes.<br />
+        </p>
+      </section>
+
+      <!-- =============================
+           4. PALETA CROMÁTICA
+      ============================== -->
+      <section class="seccion fade" style="max-width: 900px; margin: 40px auto">
+        <h2>Paleta Cromática</h2>
+
+        <p>Colores diseñados para transmitir confianza, detección y alerta.</p>
+
+        <div
+          style="
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            justify-content: center;
+            margin-top: 20px;
+          "
+        >
+          <div style="width: 120px; text-align: center">
+            <div
+              style="background: #001f7f; height: 50px; border-radius: 6px"
+            ></div>
+            Azul profundo<br />#001F7F
+          </div>
+
+          <div style="width: 120px; text-align: center">
+            <div
+              style="background: #0a33a7; height: 50px; border-radius: 6px"
+            ></div>
+            Azul intermedio<br />#0A33A7
+          </div>
+
+          <div style="width: 120px; text-align: center">
+            <div
+              style="background: #ff7a00; height: 50px; border-radius: 6px"
+            ></div>
+            Naranja acción<br />#FF7A00
+          </div>
+
+          <div style="width: 120px; text-align: center">
+            <div
+              style="background: #f0f0f0; height: 50px; border-radius: 6px"
+            ></div>
+            Gris claro<br />#F0F0F0
+          </div>
+
+          <div style="width: 120px; text-align: center">
+            <div
+              style="
+                background: #ffffff;
+                height: 50px;
+                border-radius: 6px;
+                border: 1px solid #ddd;
+              "
+            ></div>
+            Blanco<br />#FFFFFF
+          </div>
+        </div>
+      </section>
+
+      <!-- =============================
+           5. JUSTIFICACIÓN DEL DISEÑO
+      ============================== -->
+      <section class="seccion fade" style="max-width: 900px; margin: 40px auto">
+        <h2>Justificación del Diseño</h2>
+
+        <p style="line-height: 1.8">
+          ✔ Representa un ojo vigilante.<br />
+          ✔ El círculo central simula un sensor o partícula de gas.<br />
+          ✔ Las líneas curvas evocan el flujo del aire.<br />
+          ✔ La forma representa las letras “C” y “O”.<br />
+          ✔ Tipografía Montserrat para claridad y modernidad.<br />
+        </p>
+      </section>
+
+      <!-- =======================================
+     GALERÍA DE EVOLUCIÓN DEL LOGOTIPO
+======================================= -->
+      <section class="seccion fade" style="max-width: 900px; margin: 40px auto">
+        <h2>Evolución del Logotipo (Imágenes)</h2>
+
+        <!-- Contenedor flexible -->
+        <div
+          style="
+            display: flex;
+            flex-wrap: wrap;
+            gap: 25px;
+            justify-content: center;
+            margin-top: 30px;
+          "
+        >
+          <!-- Logo 3 -->
+          <div style="width: 260px; text-align: center">
+            <img
+              src="/mnt/data/Alerta CO - O centro  transparente.png"
+              style="
+                width: 100%;
+                border-radius: 10px;
+                box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+              "
+            />
+            <p style="margin-top: 10px; font-weight: bold">
+              Prototipo con “O” transparente
+            </p>
+          </div>
+
+          <!-- Logo 4 -->
+          <div style="width: 260px; text-align: center">
+            <img
+              src="/mnt/data/Alerta CO - O no  transparente 2.png"
+              style="
+                width: 100%;
+                border-radius: 10px;
+                box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+              "
+            />
+            <p style="margin-top: 10px; font-weight: bold">
+              Ajuste cromático naranja
+            </p>
+          </div>
+
+          <!-- Logo 5 -->
+          <div style="width: 260px; text-align: center">
+            <img
+              src="/mnt/data/Alerta CO - O no  transparente.png"
+              style="
+                width: 100%;
+                border-radius: 10px;
+                box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+              "
+            />
+            <p style="margin-top: 10px; font-weight: bold">
+              Versión intermedia (O sólida)
+            </p>
+          </div>
+
+          <!-- Logo 6 -->
+          <div style="width: 260px; text-align: center">
+            <img
+              src="/mnt/data/Alerta CO - O transparente  2.png"
+              style="
+                width: 100%;
+                border-radius: 10px;
+                box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+              "
+            />
+            <p style="margin-top: 10px; font-weight: bold">
+              Símbolo refinado – estilo institucional
+            </p>
+          </div>
+
+          <!-- Logo 7 -->
+          <div style="width: 260px; text-align: center">
+            <img
+              src="/mnt/data/Alerta CO - O transparente.png"
+              style="
+                width: 100%;
+                border-radius: 10px;
+                box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+              "
+            />
+            <p style="margin-top: 10px; font-weight: bold">
+              Versión de presentación
+            </p>
+          </div>
+        </div>
+
+        <!-- Texto final -->
+        <p style="text-align: justify; margin-top: 25px; line-height: 1.7">
+          La versión actual —con curva exterior naranja, tipografía Montserrat y
+          ojo sensor renovado— es la que mejor representa la identidad del
+          proyecto: tecnología, vigilancia continua y prevención del monóxido de
+          carbono. Es la utilizada oficialmente en web, redes sociales,
+          presentaciones y piezas informativas.
+        </p>
+      </section>
+
+      <!-- =============================
+           7. USOS PERMITIDOS / PROHIBIDOS
+      ============================== -->
+      <section class="seccion fade" style="max-width: 900px; margin: 40px auto">
+        <h2>Usos del Logotipo</h2>
+
+        <h3>Usos permitidos</h3>
+        <p style="line-height: 1.8">
+          ✔ Fondo blanco.<br />
+          ✔ Fondo azul institucional.<br />
+          ✔ Web, apps, impresiones, etiquetas, presentaciones.<br />
+        </p>
+
+        <h3 style="margin-top: 20px">Usos prohibidos</h3>
+        <p style="line-height: 1.8">
+          ❌ Deformar proporciones.<br />
+          ❌ Cambiar colores sin autorización.<br />
+          ❌ Usarlo sobre fondos de bajo contraste.<br />
+          ❌ Agregar efectos no autorizados.<br />
+        </p>
+      </section>
+
+      <!-- =============================
+     8. RECURSOS Y DESCARGAS
+============================== -->
+      <section class="seccion fade" style="max-width: 900px; margin: 40px auto">
+        <h2>Recursos del Proyecto</h2>
+
+        <div class="cards-container">
+          <!-- MANUAL CORPORATIVO -->
+          <section class="cardproyecto">
+            <h3>Manual Corporativo</h3>
+            <p>
+              Incluye la idea original, evolución del logotipo, tipografías y
+              colores oficiales que definen la identidad visual de AlertaCO.
+            </p>
+            <a
+              href="https://hjpdeveloper.site/detectorco/Manual_AlertaCO.pdf"
+              target="_blank"
+              download
+            >
+              Descargar PDF
+            </a>
+          </section>
+
+          <!-- FOLLETO INFORMATIVO -->
+          <section class="cardproyecto">
+            <h3>Folleto Informativo</h3>
+            <p>
+              Documento práctico con las principales recomendaciones para evitar
+              intoxicaciones por monóxido de carbono en el hogar.
+            </p>
+            <a
+              href="https://drive.google.com/file/d/1OabGg8W3VHydKye1iJrTtdFz9qOlL3Tm/view?usp=sharing"
+              target="_blank"
+              download
+            >
+              Descargar folleto
+            </a>
+          </section>
+
+          <!-- PRESENTACIÓN -->
+          <section class="cardproyecto">
+            <h3>Presentación de Negocio</h3>
+            <p>
+              Presentación completa sobre el proyecto: objetivos, modelo de
+              negocio, impacto y estrategia de comunicación.
+            </p>
+            <a
+              href="https://www.canva.com/design/DAGQl82_I3I/0PL3X83uRCuW7NFOTNx1zw/view"
+              target="_blank"
+            >
+              Ver presentación
+            </a>
+          </section>
+
+          <!-- VIDEO -->
+          <section class="cardproyecto">
+            <h3>Monóxido de Carbono</h3>
+            <iframe
+              width="100%"
+              height="315"
+              src="https://www.youtube.com/embed/N8GmtiXMiQg?si=e2KHZh20ufRW4lle"
+              frameborder="0"
+              allowfullscreen
+            >
+            </iframe>
+          </section>
+        </div>
+      </section>
+    </main>
+    <!-- ======================================
+         FOOTER
+    ======================================= -->
+    <footer
+      style="
+        background: #004080;
+        color: white;
+        text-align: center;
+        padding: 20px 10px;
+        margin-top: 40px;
+        font-size: 0.95rem;
+      "
+    >
+      <p style="margin: 0">
+        &copy; 2024 - Puhl - Tec. Sup. en Desarrollo de Software
+      </p>
+    </footer>
+  </body>
+</html>

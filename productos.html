@@ -1,0 +1,310 @@
+<!--  productos.html  -->
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Productos – Detector de Monóxido de Carbono</title>
+
+    <!-- Reutilizamos la misma hoja -->
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- === HEADER (copiado de index) === -->
+    <header>
+      <div class="logo">
+        <img src="logo.png" alt="Logo del proyecto" class="logo-img" />
+        <h1>Detector de Monóxido de Carbono</h1>
+        <nav>
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="proyecto.html">Proyecto</a></li>
+            <li>
+              <a href="productos.html" style="color: #ff7a00">Productos</a>
+            </li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- === CONTENIDO PRINCIPAL === -->
+    <main>
+      <!-- SECCIÓN PRINCIPAL DE PRODUCTOS -->
+      <section class="seccion" id="productos-top">
+        <h2>Nuestros Productos</h2>
+
+        <!-- Tarjeta de producto -->
+        <div
+          style="
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+            justify-content: center;
+            align-items: center;
+          "
+        >
+          <!-- Imagen -->
+          <img
+            src="producto1.jpg"
+            alt="Detector de Monóxido de Carbono"
+            style="
+              width: 260px;
+              border-radius: 10px;
+              box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+            "
+          />
+
+          <!-- Detalles -->
+          <div style="max-width: 400px; text-align: left">
+            <h3 style="color: #004080; margin-bottom: 10px">
+              Detector CO&nbsp;Modelo HomeSafe
+            </h3>
+            <p style="margin-bottom: 15px; line-height: 1.5">
+              Dispositivo inteligente que monitorea 24/7 la presencia de
+              monóxido de carbono en el aire. Alerta con señal sonora y visual
+              cuando los niveles superan lo recomendado por la OMS. Instalación
+              sencilla y bajo consumo de energía.
+            </p>
+
+            <!-- Precio (ejemplo) -->
+            <p
+              style="font-size: 1.3rem; font-weight: bold; margin-bottom: 20px"
+            >
+              ARS $ 18 900
+            </p>
+
+            <!-- Selector de cantidad y botón -->
+            <label for="cantidad" style="font-weight: bold">Cantidad:</label>
+            <input
+              id="cantidad"
+              type="number"
+              value="1"
+              min="1"
+              style="
+                width: 70px;
+                margin: 0 10px 20px 10px;
+                padding: 6px;
+                border-radius: 6px;
+                border: 1px solid #ccc;
+              "
+            />
+
+            <button
+              id="btnComprar"
+              style="
+                background: #004080;
+                color: #fff;
+                border: none;
+                padding: 10px 25px;
+                border-radius: 8px;
+                cursor: pointer;
+                font-weight: bold;
+                transition: background 0.3s;
+              "
+            >
+              Comprar
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ESPECIFICACIONES -->
+      <section class="seccion" style="max-width: 900px; margin: 40px auto">
+        <h2>Especificaciones Técnicas</h2>
+
+        <ul
+          style="
+            text-align: left;
+            line-height: 1.7;
+            font-size: 1.1rem;
+            margin-top: 20px;
+          "
+        >
+          <li>Sensor: MQ-7 de alta sensibilidad</li>
+          <li>Rango de medición: 10–1000 ppm</li>
+          <li>Alarma sonora: &gt; 85 dB</li>
+          <li>Señal visual: LED rojo intermitente</li>
+          <li>Tiempo de respuesta: &lt; 10 segundos ante niveles peligrosos</li>
+          <li>Alimentación: 5V USB o cargador de celular</li>
+          <li>Consumo: bajo consumo 24/7</li>
+          <li>Material: carcasa ABS ignífuga</li>
+          <li>Garantía: 12 meses</li>
+        </ul>
+      </section>
+
+      <!-- FAQ -->
+      <section class="seccion" style="max-width: 900px; margin: 40px auto">
+        <h2>Preguntas Frecuentes</h2>
+
+        <details style="margin-bottom: 15px">
+          <summary style="font-weight: bold; cursor: pointer">
+            ¿Cada cuánto se debe revisar el detector?
+          </summary>
+          <p style="margin-top: 10px">
+            Recomendamos una revisión anual para asegurar el correcto
+            funcionamiento.
+          </p>
+        </details>
+
+        <details style="margin-bottom: 15px">
+          <summary style="font-weight: bold; cursor: pointer">
+            ¿Funciona si se corta la luz?
+          </summary>
+          <p style="margin-top: 10px">
+            Podés conectarlo a un powerbank o una UPS para mantenerlo activo.
+          </p>
+        </details>
+
+        <details style="margin-bottom: 15px">
+          <summary style="font-weight: bold; cursor: pointer">
+            ¿Cómo sé que está funcionando?
+          </summary>
+          <p style="margin-top: 10px">
+            El LED indicador parpadea en color azul cada 5 segundos, señal de
+            operación normal.
+          </p>
+        </details>
+      </section>
+
+      <!-- GALERÍA -->
+      <section class="seccion">
+        <h2>Galería</h2>
+        <div
+          style="
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+          "
+        >
+          <img
+            src="producto1.jpg"
+            style="
+              width: 250px;
+              border-radius: 10px;
+              box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            "
+          />
+          <img
+            src="producto2.jpg"
+            style="
+              width: 250px;
+              border-radius: 10px;
+              box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            "
+          />
+          <img
+            src="producto3.jpg"
+            style="
+              width: 250px;
+              border-radius: 10px;
+              box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            "
+          />
+        </div>
+      </section>
+
+      <!-- COMPARACIÓN -->
+      <section class="seccion" style="max-width: 900px; margin: 40px auto">
+        <h2>Comparación con Otros Detectores</h2>
+
+        <table style="width: 100%; border-collapse: collapse; margin-top: 20px">
+          <tr style="background: #004080; color: white">
+            <th style="padding: 12px">Característica</th>
+            <th style="padding: 12px">Nuestro Detector</th>
+            <th style="padding: 12px">Otros del mercado</th>
+          </tr>
+          <tr>
+            <td style="padding: 12px">Alarma sonora + LED</td>
+            <td style="padding: 12px">✔</td>
+            <td style="padding: 12px">✔</td>
+          </tr>
+          <tr style="background: #f1f1f1">
+            <td style="padding: 12px">Medición en tiempo real</td>
+            <td style="padding: 12px">✔</td>
+            <td style="padding: 12px">✖</td>
+          </tr>
+          <tr>
+            <td style="padding: 12px">Actualizable</td>
+            <td style="padding: 12px">✔</td>
+            <td style="padding: 12px">✖</td>
+          </tr>
+          <tr style="background: #f1f1f1">
+            <td style="padding: 12px">Consumo</td>
+            <td style="padding: 12px">Muy bajo</td>
+            <td style="padding: 12px">Medio</td>
+          </tr>
+        </table>
+      </section>
+
+      <!-- BOTÓN COMPRAR AHORA -->
+      <section
+        class="seccion"
+        style="max-width: 900px; margin: 40px auto; text-align: center"
+      >
+        <a
+          href="#productos-top"
+          style="
+            background: #ef7320;
+            color: white;
+            padding: 15px 30px;
+            border-radius: 8px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            text-decoration: none;
+            transition: 0.3s;
+          "
+        >
+          Comprar ahora
+        </a>
+      </section>
+    </main>
+
+    <!-- === FOOTER (igual que index) === -->
+    <footer
+      style="
+        background: #004080;
+        color: white;
+        text-align: center;
+        padding: 20px 10px;
+        margin-top: 40px;
+        font-size: 0.95rem;
+      "
+    >
+      <p style="margin: 0">
+        &copy; 2024 - Puhl - Tec. Sup. en Desarrollo de Software
+      </p>
+    </footer>
+
+    <!-- === JS para simular la compra === -->
+    <!-- SweetAlert2 -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <script>
+      const btn = document.getElementById("btnComprar");
+      btn.addEventListener("click", () => {
+        const cantidad =
+          parseInt(document.getElementById("cantidad").value, 10) || 1;
+        const precio = 18900; // ARS - ejemplo
+        const total = cantidad * precio;
+
+        Swal.fire({
+          title: "¡Compra realizada!",
+          html: `
+        <p><strong>Producto:</strong> Detector CO Modelo HomeSafe</p>
+        <p><strong>Cantidad:</strong> ${cantidad}</p>
+        <p><strong>Total:</strong> ARS $ ${total.toLocaleString("es-AR")}</p>
+        <br>
+        <p style="font-size:0.9rem;">En breve recibirás un correo con los pasos para completar el pago.</p>
+      `,
+          icon: "success",
+          confirmButtonText: "Aceptar",
+          confirmButtonColor: "#004080",
+          background: "#ffffff",
+          color: "#333",
+        });
+      });
+    </script>
+  </body>
+</html>
